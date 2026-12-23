@@ -20,4 +20,5 @@ Estimate the conditional expected average spend/profit per transaction.
                                  transaction.
     CLTV Calculation: CLTV is a central metric in modern customer relationship management (CRM) that measures the total predicted monetary value a business      
                                  expects to generate from a customer over their entire relationship.
-Find the complete python file below:
+Find the complete project file below:
+<https://github.com/LaibaaQureshi/Probabilistic-Customer-Lifetime-Value/blob/main/CLTV_project%20(2).ipynb>
